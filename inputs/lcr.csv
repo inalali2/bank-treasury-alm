@@ -1,0 +1,16 @@
+item,type,amount_bn,factor,stressable
+Cash and central bank reserves,L1,60,1.00,0
+Government of Canada and provincial securities,L1,120,1.00,0
+Covered bonds and agency securities,L2A,30,0.85,0
+Investment grade corporate bonds and equities,L2B,10,0.50,0
+Stable retail deposits,outflow,120,0.05,1
+Less stable retail deposits,outflow,220,0.10,1
+Operational deposits,outflow,80,0.25,1
+Non-operational corporate deposits,outflow,120,0.40,1
+Financial institution deposits,outflow,50,1.00,0
+Wholesale funding maturing within 30 days,outflow,15,1.00,0
+Undrawn committed credit facilities,outflow,100,0.10,1
+Undrawn liquidity facilities,outflow,20,0.30,1
+Derivative and collateral outflows,outflow,5,1.00,0
+Performing loans maturing within 30 days,inflow,40,0.50,0
+Reverse repos on non-HQLA collateral,inflow,20,1.00,0

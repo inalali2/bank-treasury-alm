@@ -1,0 +1,36 @@
+item,side,amount_bn,bucket,coupon_pct,rate_type,index,beta,reprice_tenor
+Cash and central bank deposits,asset,60,O/N,2.25,floating,CORRA,1.0,0.003
+Supplemental liquidity: T-bills,asset,40,0-3m,2.30,fixed,GOC,1.0,0.25
+Supplemental liquidity: GoC 2y bonds,asset,40,1-2y,2.60,fixed,GOC,1.0,2
+Supplemental liquidity: GoC 5y bonds,asset,40,3-5y,2.90,fixed,GOC,1.0,5
+Supplemental liquidity: GoC 10y bonds,asset,20,7-10y,3.30,fixed,GOC,1.0,10
+Reverse repos,asset,80,0-3m,2.35,floating,CORRA,1.0,0.25
+Fixed rate mortgages,asset,30,6-12m,4.40,fixed,GOC,1.0,5
+Fixed rate mortgages,asset,40,1-2y,4.50,fixed,GOC,1.0,5
+Fixed rate mortgages,asset,45,2-3y,4.60,fixed,GOC,1.0,5
+Fixed rate mortgages,asset,85,3-5y,4.70,fixed,GOC,1.0,5
+Variable rate mortgages,asset,60,O/N,4.95,floating,PRIME,1.0,0.003
+Floating business and government loans,asset,250,O/N,5.20,floating,PRIME,1.0,0.003
+Fixed business loans,asset,20,1-2y,5.40,fixed,GOC,1.0,3
+Fixed business loans,asset,20,2-3y,5.50,fixed,GOC,1.0,3
+Fixed business loans,asset,20,3-5y,5.60,fixed,GOC,1.0,3
+Consumer loans and cards,asset,50,1-2y,9.00,fixed,GOC,1.0,2
+Corporate bonds held,asset,40,3-5y,4.10,fixed,GOC,1.0,5
+Non rate sensitive assets,asset,60,,0,nonrate,,0,
+Retail non-maturity deposits (non-core),liability,88,O/N,1.00,floating,CORRA,0.4,0.003
+Retail non-maturity deposits (core),liability,44,1-2y,0.50,fixed,GOC,1.0,2
+Retail non-maturity deposits (core),liability,44,2-3y,0.50,fixed,GOC,1.0,3
+Retail non-maturity deposits (core),liability,44,3-5y,0.50,fixed,GOC,1.0,5
+Retail term deposits (GICs),liability,30,3-6m,3.30,fixed,GOC,1.0,1
+Retail term deposits (GICs),liability,30,6-12m,3.40,fixed,GOC,1.0,1
+Retail term deposits (GICs),liability,30,1-2y,3.50,fixed,GOC,1.0,2
+Retail term deposits (GICs),liability,30,2-3y,3.60,fixed,GOC,1.0,3
+Business and government deposits,liability,250,O/N,2.00,floating,CORRA,0.8,0.003
+Wholesale term funding,liability,30,1-2y,3.70,fixed,GOC,1.0,2
+Wholesale term funding,liability,40,2-3y,3.80,fixed,GOC,1.0,3
+Wholesale term funding,liability,60,3-5y,3.90,fixed,GOC,1.0,5
+Wholesale term funding,liability,30,5-7y,4.10,fixed,GOC,1.0,7
+Repos,liability,60,0-3m,2.35,floating,CORRA,1.0,0.25
+Subordinated debt,liability,10,7-10y,4.50,fixed,GOC,1.0,10
+Non rate sensitive liabilities,liability,120,,0,nonrate,,0,
+Shareholders' equity,equity,60,,0,nonrate,,0,

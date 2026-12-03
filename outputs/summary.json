@@ -1,0 +1,15 @@
+{
+  "Curve date": "2026-12-01",
+  "Total assets (C$B)": "1,000",
+  "Base NII, 12 months (C$B)": "22.87",
+  "EVE DV01, unhedged (C$MM per bp)": "-18.6",
+  "Worst EVE loss, unhedged (% Tier 1)": "6.0",
+  "Worst NII loss, unhedged (% base NII)": "21.7",
+  "Recommended hedge": "Receive fixed 2y swap, C$63.7B at 3.39%",
+  "Worst EVE loss, hedged (% Tier 1)": "9.9",
+  "Worst NII loss, hedged (% base NII)": "14.8",
+  "Hedge first year carry (C$MM)": "386",
+  "LCR base / stress (%)": "148 / 106",
+  "CET1 move for USD +10%, current hedge (bp)": "-10.8",
+  "Ratio neutral unhedged USD (C$B)": "19.5"
+}

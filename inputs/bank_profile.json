@@ -1,0 +1,12 @@
+{
+  "_note": "Illustrative figures for a large Canadian bank. Replace with numbers from an annual report to study a specific bank.",
+  "currency": "CAD",
+  "tier1_capital_bn": 60,
+  "cet1_capital_bn": 52,
+  "rwa_total_bn": 400,
+  "rwa_usd_bn": 150,
+  "usd_net_investment_bn": 30,
+  "usd_net_investment_hedged_bn": 15,
+  "hqla_yield_pct": 2.30,
+  "marginal_funding_cost_pct": 3.90
+}
